@@ -4,14 +4,17 @@
 <meta name="description" content="Primexa Digital: kantor virtual tempat agen AI bekerja dan manusia memimpin. CEO Jrul, Manager Snipo.">
 <style>
 *{box-sizing:border-box}body{margin:0;background:#070812;color:#e8ebff;font-family:Arial,Helvetica,sans-serif}
-.hero{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:32px 20px;
-background:radial-gradient(900px 520px at 50% 32%,#241a52 0%,#0b0d24 55%,#05060f 100%)}
+.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:32px 20px;overflow:hidden;background:#05060f}
+.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
+.shade{position:absolute;inset:0;background:radial-gradient(900px 560px at 50% 38%,transparent 0%,rgba(5,6,15,.55) 62%,#05060f 100%),linear-gradient(180deg,rgba(5,6,15,.35),transparent 30%,transparent 62%,#05060f)}
+.hero-in{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center}
+.cta{margin-top:26px}.cta a{display:inline-block;padding:13px 30px;border-radius:999px;border:1px solid #7c5cff;color:#fff;text-decoration:none;font-weight:700;letter-spacing:.04em;background:rgba(124,92,255,.18);box-shadow:0 0 24px rgba(124,92,255,.35)}
+.roles,.grid{position:relative;z-index:2}
 h1{font-size:clamp(44px,11vw,118px);letter-spacing:.08em;margin:0;font-weight:800;
 background:linear-gradient(180deg,#fff,#b9a7ff 55%,#7c5cff);-webkit-background-clip:text;background-clip:text;color:transparent;
 filter:drop-shadow(0 0 26px rgba(140,110,255,.55))}
 .sub{letter-spacing:.55em;text-indent:.55em;color:#cfd6ff;font-weight:600;margin:10px 0 26px}
 .tag{font-size:clamp(16px,3.4vw,22px);color:#dfe4ff;max-width:640px;line-height:1.55}
-video{width:min(920px,94vw);border-radius:16px;margin:30px 0 8px;box-shadow:0 24px 70px rgba(0,0,0,.6);border:1px solid #2c2f5e}
 .roles{display:flex;gap:18px;flex-wrap:wrap;justify-content:center;margin:26px 0 6px}
 .card{background:rgba(20,22,52,.75);border:1px solid #2c2f5e;border-radius:14px;padding:16px 26px;min-width:190px}
 .card b{display:block;font-size:20px}.card span{color:#9aa3e8;font-size:13px;letter-spacing:.18em}
@@ -21,9 +24,13 @@ video{width:min(920px,94vw);border-radius:16px;margin:30px 0 8px;box-shadow:0 24
 footer{color:#7d86c4;text-align:center;padding:34px 16px 44px;font-size:14px}
 </style></head><body>
 <section class="hero">
+<video class="bg" src="intro.mp4" poster="poster.jpg" autoplay muted loop playsinline></video>
+<div class="shade"></div>
+<div class="hero-in">
 <h1>PRIMEXA</h1><div class="sub">DIGITAL</div>
 <p class="tag">Kantor virtual. Agen bekerja, manusia memimpin.</p>
-<video src="intro.mp4" poster="poster.jpg" autoplay muted loop playsinline></video>
+<div class="cta"><a href="https://x.com/0xjrul" target="_blank" rel="noopener">X @0xjrul</a></div>
+</div>
 <div class="roles">
 <div class="card"><span>CEO</span><b>JRUL</b></div>
 <div class="card"><span>MANAGER</span><b>SNIPO</b></div>

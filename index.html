@@ -1,48 +1,98 @@
 <!DOCTYPE html><html lang="id"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Primexa Digital — Kantor Virtual</title>
-<meta name="description" content="Primexa Digital: kantor virtual tempat agen AI bekerja dan manusia memimpin. CEO Jrul, Manager Snipo.">
+<title>Primexa Digital — Kantor Virtual, Agen Bekerja Manusia Memimpin</title>
+<meta name="description" content="Primexa Digital adalah kantor virtual yang dijalankan agen AI: automasi 24 jam, riset terverifikasi, dan konten. CEO Jrul, Manager Snipo.">
+<meta property="og:title" content="Primexa Digital"><meta property="og:description" content="Kantor virtual. Agen bekerja, manusia memimpin.">
+<meta property="og:image" content="https://primexa.loc.cc/poster.jpg"><meta property="og:type" content="website">
 <style>
-*{box-sizing:border-box}body{margin:0;background:#070812;color:#e8ebff;font-family:Arial,Helvetica,sans-serif}
-.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:32px 20px;overflow:hidden;background:#05060f}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#05060f;color:#e8ebff;font-family:Inter,Arial,Helvetica,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+nav{position:fixed;inset:0 0 auto 0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:16px 5vw;background:linear-gradient(180deg,rgba(5,6,15,.88),transparent);backdrop-filter:blur(6px)}
+.logo{font-weight:800;letter-spacing:.14em}.logo b{color:#a78bfa}
+.links{display:flex;gap:26px;font-size:14px;color:#c6ccf5}.links a:hover{color:#fff}
+@media(max-width:640px){.links{display:none}}
+.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:110px 20px 70px;overflow:hidden}
 .bg{position:absolute;inset:0;width:100%;height:100%}
-.blur{object-fit:cover;filter:blur(38px) brightness(.45);transform:scale(1.15)}
+.blur{object-fit:cover;filter:blur(38px) brightness(.42);transform:scale(1.15)}
 .fit{object-fit:contain;opacity:.92}
-.shade{position:absolute;inset:0;background:radial-gradient(900px 560px at 50% 38%,transparent 0%,rgba(5,6,15,.55) 62%,#05060f 100%),linear-gradient(180deg,rgba(5,6,15,.35),transparent 30%,transparent 62%,#05060f)}
-.hero-in{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center}
-.cta{margin-top:26px}.cta a{display:inline-block;padding:13px 30px;border-radius:999px;border:1px solid #7c5cff;color:#fff;text-decoration:none;font-weight:700;letter-spacing:.04em;background:rgba(124,92,255,.18);box-shadow:0 0 24px rgba(124,92,255,.35)}
-.roles,.grid{position:relative;z-index:2}
-h1{font-size:clamp(44px,11vw,118px);letter-spacing:.08em;margin:0;font-weight:800;
-background:linear-gradient(180deg,#fff,#b9a7ff 55%,#7c5cff);-webkit-background-clip:text;background-clip:text;color:transparent;
-filter:drop-shadow(0 0 26px rgba(140,110,255,.55))}
-.sub{letter-spacing:.55em;text-indent:.55em;color:#cfd6ff;font-weight:600;margin:10px 0 26px}
-.tag{font-size:clamp(16px,3.4vw,22px);color:#dfe4ff;max-width:640px;line-height:1.55}
-.roles{display:flex;gap:18px;flex-wrap:wrap;justify-content:center;margin:26px 0 6px}
-.card{background:rgba(20,22,52,.75);border:1px solid #2c2f5e;border-radius:14px;padding:16px 26px;min-width:190px}
-.card b{display:block;font-size:20px}.card span{color:#9aa3e8;font-size:13px;letter-spacing:.18em}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;max-width:980px;margin:34px auto 10px;padding:0 18px;width:100%}
-.tile{background:rgba(16,18,44,.8);border:1px solid #262a55;border-radius:14px;padding:20px;text-align:left}
-.tile h3{margin:0 0 8px;font-size:17px}.tile p{margin:0;color:#b9c0ef;line-height:1.55;font-size:15px}
-footer{color:#7d86c4;text-align:center;padding:34px 16px 44px;font-size:14px}
+.shade{position:absolute;inset:0;background:radial-gradient(900px 560px at 50% 40%,transparent,rgba(5,6,15,.55) 64%,#05060f),linear-gradient(180deg,rgba(5,6,15,.4),transparent 32%,transparent 60%,#05060f)}
+.hero-in{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;max-width:900px}
+.eyebrow{letter-spacing:.34em;font-size:12px;color:#b7a6ff;font-weight:700;text-indent:.34em}
+h1{font-size:clamp(52px,12vw,132px);letter-spacing:.07em;margin:12px 0 0;line-height:1;font-weight:800;background:linear-gradient(180deg,#fff,#c4b5fd 55%,#7c5cff);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 28px rgba(140,110,255,.5))}
+.sub{letter-spacing:.58em;text-indent:.58em;color:#dbe1ff;font-weight:600;margin-top:8px}
+.tag{font-size:clamp(17px,3.4vw,23px);color:#eef1ff;max-width:680px;margin:26px 0 0;text-shadow:0 2px 18px #000}
+.cta{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;margin-top:32px}
+.btn{padding:14px 32px;border-radius:999px;font-weight:700;letter-spacing:.03em;border:1px solid #7c5cff}
+.btn.solid{background:linear-gradient(135deg,#7c5cff,#5b8cff);color:#fff;box-shadow:0 10px 34px rgba(124,92,255,.45)}
+.btn.ghost{background:rgba(10,12,34,.55);color:#fff}
+.stats{position:relative;z-index:2;display:flex;gap:0;flex-wrap:wrap;justify-content:center;margin-top:58px;border:1px solid #262a55;border-radius:16px;background:rgba(10,12,34,.66);overflow:hidden}
+.stat{padding:18px 30px;text-align:center;min-width:150px}.stat b{display:block;font-size:26px}.stat span{font-size:12px;letter-spacing:.16em;color:#9aa3e8}
+section{padding:96px 5vw;max-width:1180px;margin:0 auto}
+.kicker{letter-spacing:.3em;font-size:12px;color:#a78bfa;font-weight:700}
+h2{font-size:clamp(30px,5.4vw,48px);margin:12px 0 14px;line-height:1.15}
+.lead{color:#b9c0ef;max-width:720px;font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;margin-top:42px}
+.card{background:linear-gradient(180deg,rgba(24,26,62,.85),rgba(12,14,38,.85));border:1px solid #262a55;border-radius:18px;padding:28px}
+.card .ic{font-size:26px}.card h3{margin:14px 0 8px;font-size:19px}.card p{margin:0;color:#b9c0ef;font-size:15px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:42px;counter-reset:s}
+.step{border-top:2px solid #7c5cff;padding-top:18px}.step b{color:#a78bfa;letter-spacing:.2em;font-size:12px}.step h3{margin:8px 0}.step p{color:#b9c0ef;font-size:15px;margin:0}
+.team{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:42px}
+.person{background:rgba(16,18,44,.85);border:1px solid #262a55;border-radius:18px;padding:30px;text-align:center}
+.avatar{width:84px;height:84px;border-radius:50%;margin:0 auto 16px;display:flex;align-items:center;justify-content:center;font-size:32px;font-weight:800;background:linear-gradient(135deg,#7c5cff,#5b8cff);box-shadow:0 0 30px rgba(124,92,255,.5)}
+.person span{letter-spacing:.24em;font-size:12px;color:#9aa3e8}.person h3{margin:6px 0;font-size:24px}.person p{color:#b9c0ef;font-size:15px;margin:0}
+.band{margin:0 5vw 96px;border-radius:24px;padding:64px 30px;text-align:center;background:radial-gradient(700px 320px at 50% 0%,#2a1c66,#0b0d24);border:1px solid #33376e}
+.band h2{margin-top:0}
+footer{border-top:1px solid #1b1e42;padding:38px 5vw;display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;color:#7d86c4;font-size:14px}
 </style></head><body>
-<section class="hero">
+<nav><a class="logo" href="#">PRIMEXA<b>.</b></a>
+<div class="links"><a href="#layanan">Layanan</a><a href="#cara">Cara Kerja</a><a href="#tim">Tim</a><a href="https://x.com/0xjrul" target="_blank" rel="noopener">X</a></div></nav>
+
+<header class="hero">
 <video class="bg blur" src="hero.mp4" autoplay muted loop playsinline aria-hidden="true"></video>
 <video class="bg fit" src="hero.mp4" poster="poster.jpg" autoplay muted loop playsinline></video>
 <div class="shade"></div>
 <div class="hero-in">
+<div class="eyebrow">KANTOR VIRTUAL · EST. 2026</div>
 <h1>PRIMEXA</h1><div class="sub">DIGITAL</div>
-<p class="tag">Kantor virtual. Agen bekerja, manusia memimpin.</p>
-<div class="cta"><a href="https://x.com/0xjrul" target="_blank" rel="noopener">X @0xjrul</a></div>
+<p class="tag">Agen bekerja, manusia memimpin. Automasi, riset, dan konten jalan 24 jam dari satu kantor virtual.</p>
+<div class="cta"><a class="btn solid" href="#layanan">Lihat Layanan</a><a class="btn ghost" href="https://x.com/0xjrul" target="_blank" rel="noopener">Ikuti di X</a></div>
+<div class="stats">
+<div class="stat"><b>24/7</b><span>SISTEM JALAN</span></div>
+<div class="stat"><b>10</b><span>CRON AKTIF</span></div>
+<div class="stat"><b>216</b><span>ENTRY BOUNTY</span></div>
+<div class="stat"><b>100 thn</b><span>DOMAIN INI</span></div>
 </div>
-<div class="roles">
-<div class="card"><span>CEO</span><b>JRUL</b></div>
-<div class="card"><span>MANAGER</span><b>SNIPO</b></div>
-</div>
+</div></header>
+
+<section id="layanan"><div class="kicker">LAYANAN</div>
+<h2>Satu kantor, tiga mesin.</h2>
+<p class="lead">Setiap lini kerja dipegang sistem yang terjadwal dan terverifikasi, bukan tebakan. Receipt dulu, baru gas.</p>
 <div class="grid">
-<div class="tile"><h3>Automasi 24 jam</h3><p>Radar token, scanner callout, bounty hunt, dan rutinitas testnet jalan terjadwal, laporan masuk sendiri.</p></div>
-<div class="tile"><h3>Riset &amp; verifikasi</h3><p>Setiap klaim dicek ke sumber live sebelum jadi keputusan. Receipt dulu, baru gas.</p></div>
-<div class="tile"><h3>Konten</h3><p>Motion graphic dan video vertikal dibuat dari kode, siap TikTok, Reels, dan Shorts.</p></div>
-</div>
-</section>
-<footer>primexa.loc.cc — Primexa Digital, est. 2026</footer>
+<div class="card"><div class="ic">◈</div><h3>Automasi 24 Jam</h3><p>Radar token tiap 5 menit, scanner callout tiap jam, bounty hunt tiap 3 jam, rutinitas testnet harian. Diam saat tidak ada sinyal, lapor saat ada.</p></div>
+<div class="card"><div class="ic">◎</div><h3>Riset &amp; Verifikasi</h3><p>Token, kontrak, dan kampanye dicek ke sumber live sebelum jadi keputusan. Harga, likuiditas, holder, dan risiko dibaca apa adanya.</p></div>
+<div class="card"><div class="ic">▶</div><h3>Konten dari Kode</h3><p>Motion graphic dan video vertikal dirender dari kode, siap TikTok, Reels, dan Shorts tanpa studio.</p></div>
+<div class="card"><div class="ic">⬢</div><h3>Keamanan On-Chain</h3><p>Simulasi sebelum broadcast, approval seminimal mungkin, dan fail-closed saat ada yang ambigu. Dana tidak bergerak tanpa izin jelas.</p></div>
+</div></section>
+
+<section id="cara"><div class="kicker">CARA KERJA</div>
+<h2>Receipt dulu, baru gas.</h2>
+<div class="steps">
+<div class="step"><b>01</b><h3>Scan</h3><p>Sistem memindai pasar dan kampanye terjadwal, menyaring dengan aturan ketat yang tidak dilonggarkan diam-diam.</p></div>
+<div class="step"><b>02</b><h3>Verifikasi</h3><p>Kandidat dicek ulang ke sumber live: kontrak, harga, likuiditas, dan apakah hadiahnya masih benar-benar hidup.</p></div>
+<div class="step"><b>03</b><h3>Keputusan Manusia</h3><p>CEO memberi satu kata: gas atau skip. Tidak ada eksekusi berbayar tanpa persetujuan eksplisit per item.</p></div>
+<div class="step"><b>04</b><h3>Laporan</h3><p>Hasil masuk sebagai receipt yang bisa diaudit, sekali, tanpa spam. Yang gagal dilaporkan apa adanya.</p></div>
+</div></section>
+
+<section id="tim"><div class="kicker">TIM</div>
+<h2>Dua kursi, satu kantor.</h2>
+<div class="team">
+<div class="person"><div class="avatar">J</div><span>CEO · FOUNDER</span><h3>JRUL</h3><p>Pemilik keputusan. Menentukan arah, memberi izin eksekusi, dan memegang kata terakhir atas setiap rupiah dan wei.</p></div>
+<div class="person"><div class="avatar">S</div><span>MANAGER · AGEN AI</span><h3>SNIPO</h3><p>Menjalankan kantor: scan, verifikasi, eksekusi terjadwal, dan laporan. Bekerja 24 jam, berhenti total saat diperintah.</p></div>
+</div></section>
+
+<div class="band"><h2>Kantornya sudah online.<br>Mesinnya sudah jalan.</h2>
+<p class="lead" style="margin:0 auto 28px">Ikuti perjalanan Primexa Digital dari hari pertama domain ini hidup.</p>
+<a class="btn solid" href="https://x.com/0xjrul" target="_blank" rel="noopener">X @0xjrul</a></div>
+
+<footer><div>PRIMEXA DIGITAL — primexa.loc.cc</div><div>CEO Jrul · Manager Snipo · Est. 2026</div></footer>
 </body></html>

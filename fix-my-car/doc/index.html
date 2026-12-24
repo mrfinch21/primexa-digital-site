@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fix My Car: Garage Sim — Dokumen Game</title>
-<meta name="description" content="Dokumen desain dan panduan Fix My Car: Garage Sim oleh Primexa Group.">
+<meta name="description" content="Panduan publik Fix My Car: Garage Sim oleh Primexa Group.">
 <style>
 :root{--navy:#12263a;--steel:#2f6db3;--orange:#f5821f;--cream:#fff8ec;--ink:#1d2b38;--muted:#5b6b78;--line:#e3d9c8}
 *{box-sizing:border-box}
@@ -37,7 +37,7 @@ a{color:var(--steel)}
 <header>
 <span class="badge">PRIMEXA GROUP</span>
 <h1>Fix My Car: Garage Sim</h1>
-<p>Dokumen desain &amp; panduan game · versi prototype v60 · 24 Desember 2026</p>
+<p>Panduan game · Segera hadir</p>
 </header>
 <main>
 
@@ -46,224 +46,112 @@ a{color:var(--steel)}
 <li><a href="#identitas">Identitas game</a></li>
 <li><a href="#loop">Core loop</a></li>
 <li><a href="#bengkel">Tiga bengkel</a></li>
-<li><a href="#katalog">Katalog 127 part</a></li>
-<li><a href="#kasus">Kasus 120 + 90</a></li>
-<li><a href="#ekonomi">Ekonomi &amp; diamond unlock</a></li>
-<li><a href="#qte">QTE combo</a></li>
-<li><a href="#level">Level, XP &amp; gelar plakat</a></li>
+<li><a href="#katalog">Katalog part</a></li>
+<li><a href="#kasus">Kasus pelanggan</a></li>
+<li><a href="#qte">QTE pasang part</a></li>
+<li><a href="#gelar">Level &amp; gelar bengkel</a></li>
 <li><a href="#leaderboard">Leaderboard bulanan</a></li>
-<li><a href="#monetisasi">Monetisasi</a></li>
 <li><a href="#karakter">Karakter &amp; outfit</a></li>
 <li><a href="#settings">Settings, privacy &amp; feedback</a></li>
 <li><a href="#website">Website</a></li>
-<li><a href="#rilis">Rencana rilis &amp; keamanan</a></li>
-<li><a href="#roadmap">Roadmap</a></li>
 </ol></nav>
 
 <section id="identitas"><h2>1. Identitas game</h2>
 <table>
 <tr><th>Nama game</th><td>Fix My Car: Garage Sim</td></tr>
 <tr><th>Developer</th><td>Primexa Group</td></tr>
-<tr><th>Platform</th><td>Android, landscape, offline-first</td></tr>
-<tr><th>Gaya visual</th><td>2D kartun warna penuh, bukan manga. Semua aset digambar dari nol.</td></tr>
+<tr><th>Platform</th><td>Android, landscape</td></tr>
+<tr><th>Gaya visual</th><td>2D kartun warna penuh</td></tr>
 <tr><th>Bahasa</th><td>Indonesia, English, Español, Português</td></tr>
-<tr><th>Target pemain</th><td>13+ umum, pemain casual yang suka mikir diagnosis</td></tr>
-<tr><th>Status</th><td>Prototype v60, playtest internal. Belum rilis Play Store.</td></tr>
+<tr><th>Status</th><td>Segera hadir, masih dalam pengembangan</td></tr>
 </table>
-<p>Fix My Car adalah game simulasi bengkel: pelanggan datang dengan keluhan, pemain memeriksa, mendiagnosis penyebabnya dari 4 kandidat, membeli part yang benar, memasangnya lewat QTE, lalu dibayar. Gejala mirip, penyebab beda — persis kerja bengkel beneran. Data part dan harga diambil dari data sparepart asli, jadi nama part dan harganya masuk akal.</p>
+<p>Fix My Car adalah game simulasi bengkel: pelanggan datang dengan keluhan, pemain memeriksa, mendiagnosis penyebabnya, membeli part yang benar, memasangnya, lalu dibayar. Gejala mirip, penyebab bisa beda — persis kerja bengkel beneran.</p>
 </section>
 
 <section id="loop"><h2>2. Core loop</h2>
 <ol>
-<li><b>Parkiran:</b> pemain memilih sendiri mobil berikutnya dari slot parkir. Tap mobil menampilkan keluhan, perkiraan bayaran, dan kesulitan.</li>
-<li><b>Periksa:</b> 3 pemeriksaan gratis per mobil. Hasilnya berupa observasi gejala, bukan vonis. Pemeriksaan tambahan berbayar koin, biayanya naik mengikuti level bengkel.</li>
-<li><b>Diagnosis:</b> pilih 1 dari 4 kandidat penyebab. Kandidat yang sudah salah terkunci abu-abu dengan tanda X.</li>
-<li><b>Beli part:</b> beli dari toko atau pakai stok gudang. Part mahal tertentu perlu dibuka dulu dengan diamond (sekali selamanya).</li>
-<li><b>Pasang:</b> QTE combo (lihat bab 7). Tidak ada panel lepas-pasang di bawah kap — alurnya selalu beli → pasang QTE → selesai.</li>
-<li><b>Hasil:</b> diagnosis benar, pelanggan bayar harga part + jasa + tip, rating dan bintang koleksi naik. Diagnosis salah, part masuk gudang jadi stok, koin terkunci di stok, diagnosis ulang.</li>
+<li><b>Parkiran:</b> pemain memilih sendiri kendaraan berikutnya dari slot parkir.</li>
+<li><b>Periksa:</b> hasil pemeriksaan berupa observasi gejala, bukan vonis.</li>
+<li><b>Diagnosis:</b> pilih penyebab yang paling masuk akal dari beberapa kandidat.</li>
+<li><b>Beli part:</b> beli dari toko atau pakai stok gudang.</li>
+<li><b>Pasang:</b> selesaikan QTE pasang part.</li>
+<li><b>Hasil:</b> diagnosis benar, pelanggan membayar dan memberi ulasan. Diagnosis salah, part masuk gudang jadi stok dan pemain mendiagnosis ulang.</li>
 </ol>
-<p>Tidak ada jam kerja atau timer. Tantangannya murni keluhan pelanggan dan ketepatan diagnosis. Mobil yang sedang dikerjakan bisa dibatalkan kembali ke parkiran tanpa hukuman rating, progres pemeriksaannya tetap tersimpan.</p>
+<p>Tidak ada jam kerja atau timer. Tantangannya murni keluhan pelanggan dan ketepatan diagnosis.</p>
 <h3>Jenis job</h3>
 <ul>
-<li><b>Diagnosis</b> — gejala misterius, tebak penyebabnya. Job yang tegang.</li>
-<li><b>Servis rutin</b> — pelanggan minta part tertentu, tanpa tebakan. Rasio parkiran 2 diagnosis : 1 rutin.</li>
+<li><b>Diagnosis</b> — gejala misterius, cari penyebabnya.</li>
+<li><b>Servis rutin</b> — pelanggan meminta part atau servis tertentu.</li>
 <li><b>Repair &amp; upgrade</b> — perbaikan bodi dan upgrade tampilan di bengkel repair.</li>
 </ul>
-<h3>Rating &amp; bintang</h3>
-<p>Rating adalah rata-rata 20 ulasan terakhir, mulai 3,0. Sekali benar 5 bintang, rutin beres 4, salah sekali 3, salah dua kali atau lebih 2, pelanggan pergi 1. Rating di bawah 2,5 membuat kasus yang datang lebih murah; rating di atas 4 membuat kasus mahal lebih sering datang dan peluang tip naik. Total bintang koleksi hanya bertambah dan tidak bisa dibelanjakan.</p>
+<p>Rating bengkel mengikuti ulasan pelanggan terakhir. Bintang koleksi hanya bertambah seiring bengkel berkembang.</p>
 </section>
 
 <section id="bengkel"><h2>3. Tiga bengkel</h2>
-<table>
-<tr><th>Bengkel</th><th>Terbuka</th><th>Slot parkir</th><th>Isi</th></tr>
-<tr><td>Mobil</td><td>Dari awal</td><td>3 → 4 (Lv3) → 5 (Lv6)</td><td>Diagnosis + servis rutin mobil, 6 tipe mobil × 10 warna</td></tr>
-<tr><td>Truk</td><td>Level 10</td><td>2, +1 di Lv14/22/30</td><td>Diagnosis + rutin truk, 4 tipe truk × 6 warna</td></tr>
-<tr><td>Repair</td><td>Level 15</td><td>1, +1 di Lv20/26/33/40</td><td>Perbaikan bodi &amp; upgrade tampilan</td></tr>
-</table>
-<p>Di luar bengkel adalah area parkir dengan fasad bengkel; nama bengkel pemain tampil permanen di papan fasad (maksimal 18 karakter, diisi sekali). Mobil berada di lantai bay tanpa lift. Kaca pecah tetap urusan ganti part di bengkel mobil biasa; bengkel repair khusus penyok, bumper retak, cat baret, kerusakan tabrakan, dan upgrade tampilan (bumper sport, grille, spoiler, velg, lampu LED).</p>
-<p>12 pelanggan tampil berganti-ganti tanpa nama, tampilan global. Pelanggan truk memakai pelanggan yang sama kecuali nenek-nenek, ditambah 4 sopir truk.</p>
-</section>
-
-<section id="katalog"><h2>4. Katalog 127 part</h2>
-<p>Katalog terkunci <b>127 part</b> termasuk 10 cairan. Kategori toko: Special · Semua · Rem · Kopling-Transmisi · Mesin · Kelistrikan · Kaki-kaki · Pendingin · Bodi · Cairan · Lainnya. Toko mobil menampilkan 117 part, toko truk 75 part (tab Bodi disembunyikan untuk truk). Harga truk +20% dari harga mobil.</p>
-<p>Harga koin mengikuti harga sparepart asli dengan rasio Rp3.000 = 1 koin, dibulatkan ke kelipatan 10, minimum 20, maksimum 600. Cairan antara lain oli mesin, minyak rem, oli transmisi, coolant, freon AC, dan WD-40.</p>
-<h3>Gudang</h3>
 <ul>
-<li>Mulai 10 slot, +2 slot tiap 3 level. Part sama menumpuk satu slot dengan badge jumlah.</li>
-<li>Stok bisa dipakai ke mobil aktif, dijual balik 50% harga, atau di-forge jadi diamond.</li>
-<li>Gudang penuh: part baru yang mau masuk memicu pilihan jual/forge, kapasitas tidak boleh lewat.</li>
+<li><b>Bengkel Mobil</b> — terbuka dari awal, diagnosis dan servis rutin mobil.</li>
+<li><b>Bengkel Truk</b> — terbuka seiring level bengkel naik, khusus kendaraan truk.</li>
+<li><b>Bengkel Repair</b> — terbuka di level lebih tinggi, khusus perbaikan bodi dan upgrade tampilan.</li>
 </ul>
-<h3>Item Special (diamond)</h3>
-<p>Boost Jasa, Diskon Part 20%, Pemeriksaan Gratis +3, Boost XP, dan Perisai Rating dibeli dengan diamond. Diamond didapat dari forge stok, misi harian, roda hadiah, iklan rewarded, dan hadiah leaderboard.</p>
+<p>Di luar bengkel adalah area parkir dengan fasad bengkel. Nama bengkel pemain tampil di papan fasad dan bersifat unik, tidak bisa duplikat dengan pemain lain.</p>
 </section>
 
-<section id="kasus"><h2>5. Kasus 120 + 90</h2>
-<ul>
-<li><b>120 kasus mobil</b> (80 diagnosis + 40 rutin) dan <b>90 kasus truk</b> (60 diagnosis + 30 rutin), antrean terpisah per bengkel.</li>
-<li>Urutan kasus <b>acak per pemain</b>, tidak berulang sebelum pool habis. Urutan kartu periksa dan kandidat diagnosis juga diacak tiap kasus.</li>
-<li>Hint pemeriksaan berupa observasi gejala, tidak pernah menyebut vonis penyebab.</li>
-<li>Tutorial kasus pertama mengantar pemain menyelesaikan satu mobil langkah demi langkah.</li>
-</ul>
-<div class="callout">Karena urutannya acak, line tiap pemain beda. Yang sama hanya aturan mainnya — penting untuk keadilan leaderboard.</div>
+<section id="katalog"><h2>4. Katalog part</h2>
+<p>Toko menyediakan berbagai part mobil dan truk dalam kategori rem, kopling-transmisi, mesin, kelistrikan, kaki-kaki, pendingin, bodi, cairan, dan lainnya. Nama part memakai istilah bengkel yang sebenarnya.</p>
+<p>Stok gudang bisa dipakai ke kendaraan aktif atau dikelola kembali. Ada juga item bantuan khusus dan misi harian serta roda hadiah untuk membantu progres.</p>
 </section>
 
-<section id="ekonomi"><h2>6. Ekonomi &amp; diamond unlock</h2>
-<h3>Jasa flat per mobil</h3>
-<p>Pelanggan membayar harga part + jasa flat + tip. Jasa tidak lagi persentase harga part, supaya part mahal tidak menggelembungkan penghasilan.</p>
-<table>
-<tr><th>Job</th><th>Jasa</th></tr>
-<tr><td>Servis rutin</td><td>30 koin</td></tr>
-<tr><td>Diagnosis mudah / sedang / susah</td><td>40 / 60 / 90 koin</td></tr>
-<tr><td>Truk</td><td>×1,5</td></tr>
-<tr><td>Repair kerusakan / upgrade tampilan</td><td>80 / 60 koin</td></tr>
-</table>
-<p>Boost Jasa menggandakan jasa; iklan rewarded sesudah servis menggandakan jasa lagi (maksimal 5×/hari). Tip acak: diagnosis sekali benar berpeluang lebih besar daripada rutin, dan peluangnya naik saat rating di atas 4.</p>
-<h3>Diamond unlock part mahal</h3>
-<table>
-<tr><th>Harga part</th><th>Unlock</th></tr>
-<tr><td>Di bawah 250 koin</td><td>Bebas, koin saja</td></tr>
-<tr><td>250–499 koin</td><td>20 diamond, sekali selamanya</td></tr>
-<tr><td>500 koin ke atas</td><td>40 diamond, sekali selamanya</td></tr>
-</table>
-<p>Unlock berlaku selamanya per part, bukan per pembelian. Diamond bisa didapat gratis dari iklan rewarded (+10 diamond, maksimal 5×/hari dari popup unlock), forge, misi, roda, dan leaderboard — jadi bukan paywall. Koin starter 1.000.</p>
-<h3>Anti-mentok</h3>
+<section id="kasus"><h2>5. Kasus pelanggan</h2>
 <ul>
-<li>Jual/forge stok gudang.</li>
-<li>Roda hadiah harian: 1 putaran gratis + 3 putaran iklan, 8 hadiah.</li>
-<li>Iklan rewarded +100 koin, maksimal 5×/hari.</li>
-<li>Pinjaman darurat 500 koin saat koin di bawah 20, dicicil otomatis 20% tiap bayaran pelanggan sampai lunas.</li>
-<li>Misi harian 3: selesai 5 mobil, diagnosis sekali benar 3×, servis rutin 2×; klaim semua dapat +1 putaran roda.</li>
-<li>Mobil dengan part terkunci yang belum sanggup dibuka bisa dibatalkan ke parkiran atau ditonton iklannya untuk diamond.</li>
+<li>Kasus mobil dan truk antre terpisah per bengkel.</li>
+<li>Urutan kasus acak per pemain, jadi perjalanan tiap bengkel berbeda.</li>
+<li>Petunjuk pemeriksaan berupa observasi gejala, tidak pernah menyebut vonis penyebab.</li>
+<li>Tutorial awal mengantar pemain menyelesaikan kendaraan pertama langkah demi langkah.</li>
 </ul>
 </section>
 
-<section id="qte"><h2>7. QTE combo</h2>
+<section id="qte"><h2>6. QTE pasang part</h2>
 <ul>
-<li><b>Part biasa:</b> QTE swipe kunci pas. Geser kunci sampai bar penuh = terpasang. Pivot tepat di tengah mur, ujung baut diam, gerakan mengikuti jari.</li>
-<li><b>Momen menentukan</b> — part harga 200 koin ke atas, diagnosis susah, repair/upgrade: QTE jarum. Tap di mana saja saat jarum di zona hijau tengah = Sempurna, bonus +25 koin melebur ke tip pelanggan. Zona kuning = Bagus. Zona abu-abu = Meleset, QTE diulang, part belum terpasang, tanpa hukuman.</li>
-<li>QTE swipe tampil di dinding atas bengkel tanpa kotak popup, mobil dan mekanik tetap kelihatan.</li>
-<li>Diagnosis salah yang Sempurna tidak memberi bonus. Reload di tengah QTE melanjutkan tanpa dobel bayar.</li>
+<li><b>Part biasa:</b> geser kunci pas sampai bar penuh untuk memasang part.</li>
+<li><b>Momen menentukan:</b> QTE jarum, tap saat jarum berada di zona terbaik untuk hasil sempurna.</li>
+<li>Hasil QTE yang bagus bisa memberi bonus tip dari pelanggan.</li>
 </ul>
 </section>
 
-<section id="level"><h2>8. Level, XP &amp; gelar plakat</h2>
-<h3>XP</h3>
-<p>XP per mobil: rutin 10, diagnosis mudah 20, sedang 35, susah 50, bonus sekali benar +10, repair kerusakan 35, upgrade 30.</p>
-<p>Kebutuhan naik level: <b>150 + 50 × level</b>. Total ke level 10 (bengkel truk) 3.600 XP, kira-kira 120 mobil atau 2–4 jam main aktif. Ke level 15 (bengkel repair) 7.350 XP. Hadiah naik level: bonus koin level × 50, slot parkir dan gudang sesuai bab 3, bengkel baru di level 10 dan 15.</p>
-<h3>Gelar &amp; plakat bintang</h3>
-<p>Koleksi bintang punya <b>100 tingkatan sampai 50.000 bintang</b>, hadiah diklaim dengan tombol Klaim (koin, boost, stok gratis, dan gelar). Gelar tertinggi yang sudah diklaim tampil sebagai <b>plakat di dinding bengkel mobil</b> dan di profil bengkel, plus badge kecil di HUD samping level. Warna/material plakat naik mengikuti band gelar:</p>
-<table>
-<tr><th>Tingkatan</th><th>Gelar</th></tr>
-<tr><td>2–9</td><td>Pemula</td></tr>
-<tr><td>10–19</td><td>Rajin</td></tr>
-<tr><td>20–29</td><td>Terpercaya</td></tr>
-<tr><td>30–39</td><td>Favorit</td></tr>
-<tr><td>40–49</td><td>Profesional</td></tr>
-<tr><td>50–59</td><td>Master</td></tr>
-<tr><td>60–69</td><td>Elite</td></tr>
-<tr><td>70–79</td><td>Juara</td></tr>
-<tr><td>80–89</td><td>Grand Master</td></tr>
-<tr><td>90–99</td><td>Sultan</td></tr>
-<tr><td>100</td><td>Legenda</td></tr>
-</table>
-<p class="small">Gelar mengikuti bahasa: Pemula menjadi Newbie (English), Principiante (Español), Iniciante (Português), dan seterusnya sampai Legenda/Legend/Leyenda/Lenda. Profil bengkel menggabungkan nama bengkel, level, rating, total bintang, earning bulan ini, badge juara, dan daftar 100 tingkatan yang bisa di-scroll; posisi scroll terkunci setelah klaim supaya pemain bisa klaim berurutan.</p>
+<section id="gelar"><h2>7. Level &amp; gelar bengkel</h2>
+<p>Bengkel naik level seiring kendaraan selesai dikerjakan. Level membuka slot parkir, gudang lebih besar, dan bengkel baru.</p>
+<p>Koleksi bintang memberi gelar bengkel bertingkat, dari <b>Pemula</b> naik terus sampai <b>Legenda</b>. Gelar tertinggi yang sudah diklaim tampil sebagai plakat di dinding bengkel dan di profil bengkel.</p>
 </section>
 
-<section id="leaderboard"><h2>9. Leaderboard bulanan</h2>
+<section id="leaderboard"><h2>8. Leaderboard bulanan</h2>
+<p>Pemain bersaing earning bengkel setiap bulan. Papan menampilkan podium, peringkat, nama bengkel, dan earning, lengkap dengan baris peringkatmu sendiri. Periode berganti tiap bulan dan hasil bulan lalu tetap bisa dilihat.</p>
+<p>Pemain teratas berkesempatan mendapat hadiah dan badge juara yang tampil di profil bengkel.</p>
+</section>
+
+<section id="karakter"><h2>9. Karakter &amp; outfit</h2>
+<p>Pemain bisa memilih mekanik dengan kemampuan masing-masing dan mengganti outfit wearpack lewat wardrobe. Karakter dan outfit tampil sebagai sprite utuh yang rapi di dalam bengkel.</p>
+</section>
+
+<section id="settings"><h2>10. Settings, privacy &amp; feedback</h2>
 <ul>
-<li>Skor = <b>earning jasa + tip</b> selama sebulan, bukan harga part. Reset otomatis tanggal 1, bulan lalu tersimpan. Tab Bulan Ini / Bulan Lalu, podium 2-1-3, baris peringkat + nama bengkel + earning, baris oranye “Peringkatmu”.</li>
-<li>Hadiah diamond peringkat 1–10 menurun (500 sampai 20) plus badge juara 1/2/3; peserta di luar 10 besar dapat badge peserta. Badge tampil di profil bengkel.</li>
-<li>Sync otomatis: tiap mobil selesai, earning langsung ditambah dan dikirim ke leaderboard. Di prototype sekarang earning masih lokal dan baris lain contoh.</li>
-</ul>
-<div class="callout"><b>Anti-curang:</b> skor dari HP pemain tidak dipercaya begitu saja. Sebelum hadiah beneran dibuka, earning dihitung server dari event servis yang terkirim, dengan batas jasa+tip per mobil dan pemeriksaan kewajaran, satu akun satu skor, dan verifikasi juara sebelum hadiah dibagikan. Server awal memakai layanan gratis (belum perlu VPS); VPS baru dipertimbangkan kalau pemain sudah ramai.</div>
-<p>Rencana kompetisi: lomba tester bulanan dulu untuk pengumuman, hadiah diamond + badge. Hadiah uang beneran baru dipertimbangkan setelah 10.000 download dan penghasilan iklan menutupinya, dengan syarat diumumkan jelas tanpa janji tanggal.</p>
-</section>
-
-<section id="monetisasi"><h2>10. Monetisasi</h2>
-<ul>
-<li><b>AdMob rewarded dari awal rilis</b>, selalu pilihan pemain di momen kebutuhan: gandakan jasa, +100 koin, +10 diamond untuk unlock, putaran roda ekstra. Tidak ada iklan paksa/interstitial.</li>
-<li><b>Tidak ada in-app purchase di v1.</b></li>
-<li>Offerwall sisi pemain dapat diamond dipertimbangkan setelah rilis dan pemain tumbuh. Membeli pemain lewat offerwall aplikasi lain hanya kalau penghasilan per pemain sudah menutup biaya akuisisinya.</li>
-<li>Pertumbuhan awal organik $0 sampai mentok, baru iklan berbayar. Urutan pasar: Indonesia, lalu Brasil/Meksiko, AS/Inggris belakangan.</li>
-</ul>
-</section>
-
-<section id="karakter"><h2>11. Karakter &amp; outfit</h2>
-<table>
-<tr><th>Karakter</th><th>Harga</th><th>Kemampuan</th></tr>
-<tr><td>Ethan</td><td>Gratis</td><td>Mekanik awal</td></tr>
-<tr><td>Emma</td><td>400 diamond</td><td>Diskon beli part 5%</td></tr>
-<tr><td>Mia</td><td>700 diamond</td><td>XP +20%</td></tr>
-<tr><td>Lucas</td><td>1.000 diamond</td><td>Tip +25%</td></tr>
-</table>
-<p>10 outfit wearpack utuh (navy gratis, lainnya 30–200 diamond), kartu wardrobe menampilkan outfit saja. Karakter dan outfit adalah sprite utuh per pose, bukan lapisan tempelan. Aksesori sudah dicoba dan dibuang karena terlihat menimpa, bukan dipakai.</p>
-</section>
-
-<section id="settings"><h2>12. Settings, privacy &amp; feedback</h2>
-<ul>
-<li>Bahasa (4), musik, efek suara, getar, reset progress dengan konfirmasi.</li>
-<li><b>Privacy Policy</b> dan <b>Terms</b> membuka halaman game di website.</li>
-<li><b>Feedback</b> dan <b>Bug Report</b> membuka email ke primexagroup01@gmail.com dengan subjek otomatis.</li>
+<li>Pilihan bahasa, musik, efek suara, dan getar.</li>
+<li><b>Privacy Policy</b> dan <b>Terms</b> tersedia dari Settings.</li>
+<li><b>Feedback</b> dan <b>Bug Report</b> untuk mengirim masukan ke tim.</li>
 <li><b>Credits</b> Primexa Group dan nomor versi tampil di Settings.</li>
-<li>Save prototype di penyimpanan browser HP. Versi rilis: Google Play Games sign-in otomatis + cloud save, tamu tetap bisa main save lokal.</li>
 </ul>
 </section>
 
-<section id="website"><h2>13. Website</h2>
+<section id="website"><h2>11. Website</h2>
 <table>
 <tr><th>Alamat</th><th>Isi</th></tr>
-<tr><td>primexa.loc.cc</td><td>Primexa Group, pintu utama dua kartu besar</td></tr>
+<tr><td>primexa.loc.cc</td><td>Primexa Group</td></tr>
 <tr><td>primexa.loc.cc/sparepart</td><td>Primexa Motor, sparepart mobil &amp; truk</td></tr>
-<tr><td>primexa.loc.cc/fix-my-car</td><td>Halaman game Fix My Car, status segera hadir</td></tr>
-<tr><td>primexa.loc.cc/fix-my-car/doc</td><td>Dokumen ini</td></tr>
+<tr><td>primexa.loc.cc/fix-my-car</td><td>Halaman game Fix My Car</td></tr>
 </table>
-<p>Akun resmi: email primexagroup01@gmail.com, X @primexagroup. TikTok dan Instagram menyusul dengan nama yang sama untuk mengamankan nama; konten diposting setelah game layak.</p>
-</section>
-
-<section id="rilis"><h2>14. Rencana rilis &amp; keamanan</h2>
-<ul>
-<li>APK/AAB dibangun saat game dinyatakan layak. Play Console akun personal baru, closed test 12 tester selama 14 hari (cadangan tester disiapkan lebih banyak).</li>
-<li>Google Play Games: sign-in otomatis, cloud save, leaderboard. Play Integrity untuk deteksi aplikasi dimodifikasi.</li>
-<li>AdMob rewarded asli menggantikan simulasi iklan prototype. Tombol tes (+10.000 diamond, +100 bintang) dihapus sebelum rilis.</li>
-<li>Feature graphic, screenshot Play Store, privacy policy, dan pengumuman kompetisi disiapkan menjelang rilis.</li>
-</ul>
-<h3>Keamanan file</h3>
-<p>APK pada dasarnya arsip yang bisa dibongkar; file tidak bisa dikunci total. Yang dilakukan: kode diobfuscate, aset penting dienkripsi ringan, Play Integrity aktif. Kunci keamanan beneran ada di server: earning, hadiah diamond, dan leaderboard dihitung server, jadi file dibongkar pun hadiah tidak bisa dipalsukan.</p>
-</section>
-
-<section id="roadmap"><h2>15. Roadmap</h2>
-<ol>
-<li><b>Sekarang:</b> playtest prototype v60, kumpulkan bug per ronde screenshot, perbaiki yang disepakati.</li>
-<li><b>Stabil:</b> pacing ekonomi/XP terasa pas, ikon dan popup rapi di layar kecil.</li>
-<li><b>Siap APK:</b> Play Games + cloud save + leaderboard server, AdMob asli, Play Integrity, obfuscate, hapus tombol tes.</li>
-<li><b>Closed test:</b> 12+ tester, 14 hari, perbaiki temuan.</li>
-<li><b>Rilis:</b> Play Store, konten organik TikTok/Instagram/X, lomba tester bulanan.</li>
-<li><b>Tumbuh:</b> kasus dan katalog bertahap diperbanyak, offerwall sisi pemain, hadiah uang setelah 10.000 download dan iklan menutupi.</li>
-</ol>
-<p class="small">Parkir untuk nanti: cerita milestone, koleksi mobil mewah, pelanggan tetap, album koleksi kendaraan, event diskon supplier. Achievement tidak dibuat karena koleksi bintang sudah menutupinya.</p>
+<p>Kontak resmi: primexagroup01@gmail.com · X @primexagroup</p>
 </section>
 
 </main>
-<footer>Fix My Car: Garage Sim © Primexa Group · primexa.loc.cc/fix-my-car · primexagroup01@gmail.com</footer>
+<footer>Fix My Car: Garage Sim © Primexa Group · primexa.loc.cc/fix-my-car</footer>
 </body>
 </html>
